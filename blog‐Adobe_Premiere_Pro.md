@@ -60,5 +60,18 @@ https://creativecloud.adobe.com/cc/learn/premiere-pro/web/at-work-tutorial-cut-a
 キーボードショートカットキーの（A）はトラックの前方選択ツールになります。これを使うことで、選択した箇所のクリップを含む後続のクリップ全てを選択することができます。その状態でクリップをずらし、詰め過ぎた箇所を再度引き伸ばすことで対処することができます。
 
 
+### テロップ
 
+- 左右中央合わせ
+- テロップエフェクト
+- 色調整
+- フォント選択
 
+### 音追加
+
+- 効果音ラボ
+  - https://soundeffect-lab.info/sound/anime/
+
+### サムネイル
+
+- express
